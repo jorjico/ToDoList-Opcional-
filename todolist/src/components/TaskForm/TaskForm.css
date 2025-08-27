@@ -1,0 +1,69 @@
+/* Fondo general del formulario */
+.task-form {
+    background-color: #3a3a3a; /* gris oscuro */
+    padding: 30px;
+    width: 400px;
+    margin: 50px auto; /* centrado horizontal */
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+/* Cada bloque de input */
+.task-input {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+.task-input label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Inputs y textarea */
+.task-input input,
+.task-input textarea,
+.task-input select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    resize: none;
+}
+
+/* Color de fondo de los inputs */
+.task-input input,
+.task-input textarea {
+    background-color: #eaeaea;
+    color: #000;
+}
+
+/* Select */
+.task-input select {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Botón */
+.create-task {
+    background-color: #2ecc71; /* verde */
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 150px;
+    align-self: center; /* centrado */
+}
+
+.create-task:hover {
+    background-color: #27ae60; /* verde más oscuro al pasar el mouse */
+} 
